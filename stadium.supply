@@ -1,0 +1,9 @@
+stadium-supply/
+├── public/
+│   └── images/   ← put all jersey images here (editable)
+├── src/
+│   └── App.js    ← main React code (Stadium Supply)
+├── package.json
+├── README.md
+└── .gitignore
+
